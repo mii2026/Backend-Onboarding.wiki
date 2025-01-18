@@ -1,1 +1,1 @@
-Welcome to the Login wiki!
+[Convention](https://github.com/mii2026/Login/wiki/Convention)
